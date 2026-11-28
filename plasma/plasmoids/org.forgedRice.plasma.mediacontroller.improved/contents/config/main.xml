@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd" >
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <entry name="volumeStep" type="Int">
+      <default>5</default>
+      <min>1</min>
+      <max>20</max>
+    </entry>
+    <entry name="compactMaxWidth" type="Int">
+      <default>20</default>
+      <min>5</min>
+      <max>100</max>
+    </entry>
+    <entry name="compactMinWidth" type="Int">
+      <default>0</default>
+      <min>0</min>
+      <max>100</max>
+    </entry>
+    <entry name="hideWhenIdle" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="ignoredPlayers" type="StringList">
+      <default></default>
+    </entry>
+    <entry name="noArtworkIcon" type="String">
+      <default>applications-multimedia</default>
+    </entry>
+    <!-- beside | below the artwork, for the popup's title, artist and album. -->
+    <entry name="expandedInfoPosition" type="String">
+      <default>beside</default>
+    </entry>
+    <entry name="enableScrollingText" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="scrollingTextSpeed" type="Int">
+      <default>50</default>
+      <min>10</min>
+      <max>200</max>
+    </entry>
+    <entry name="compactShowControls" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="compactShowPrevious" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="compactShowPlayPause" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="compactShowNext" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="compactShowProgress" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="compactControlsSize" type="Int">
+      <default>22</default>
+      <min>12</min>
+      <max>64</max>
+    </entry>
+    <entry name="compactProgressHeight" type="Int">
+      <default>6</default>
+      <min>2</min>
+      <max>24</max>
+    </entry>
+    <entry name="compactProgressColor" type="String">
+      <default></default>
+    </entry>
+    <!-- theme | art | custom. Empty means never chosen, in which case the
+         colour key beside it still decides, the way it did before this
+         existed: a colour already set means custom, none means theme. -->
+    <entry name="compactProgressColorSource" type="String">
+      <default></default>
+    </entry>
+    <!-- theme | art | custom, for the track title and artist in the panel. -->
+    <entry name="compactTextColorSource" type="String">
+      <default>theme</default>
+    </entry>
+    <entry name="compactTextColor" type="String">
+      <default></default>
+    </entry>
+    <!-- How far the art colour is taken towards the artwork, 0 leaving the
+         theme's own text colour and 100 following the cover exactly. -->
+    <entry name="compactTextArtStrength" type="Int">
+      <default>100</default>
+      <min>0</min>
+      <max>100</max>
+    </entry>
+    <!-- artwork (the blurred cover, as before) | art | theme | custom -->
+    <entry name="expandedBackgroundSource" type="String">
+      <default>artwork</default>
+    </entry>
+    <entry name="expandedBackgroundColor" type="String">
+      <default></default>
+    </entry>
+    <!-- theme | art | custom. Overrides the highlight colour the standard
+         controls read, which is what tints the seek slider, the button
+         highlights and their borders in both views. -->
+    <entry name="accentColorSource" type="String">
+      <default>theme</default>
+    </entry>
+    <entry name="accentColor" type="String">
+      <default></default>
+    </entry>
+    <entry name="compactControlsPosition" type="String">
+      <default>auto</default>
+    </entry>
+    <entry name="compactProgressPosition" type="String">
+      <default>auto</default>
+    </entry>
+    <entry name="compactControlsOrientation" type="String">
+      <default>horizontal</default>
+    </entry>
+    <entry name="compactProgressFirst" type="Bool">
+      <default>true</default>
+    </entry>
+    <!-- Empty means the user has never chosen, so the setting this one
+         replaced still decides: a size carried over from before is honoured
+         rather than silently reverting that widget to automatic. -->
+    <entry name="compactAlbumArt" type="String">
+      <default></default>
+    </entry>
+    <!-- crop | fit | match. How non-square artwork is shaped in the panel:
+         cropped to a square, fitted whole inside a square, or given a box
+         the shape of the artwork. Defaults to match, which is what 1.8 did. -->
+    <entry name="compactAlbumArtShape" type="String">
+      <default>match</default>
+    </entry>
+    <entry name="compactAlbumArtSize" type="Int">
+      <default>0</default>
+      <min>0</min>
+      <max>256</max>
+    </entry>
+    <entry name="enableVisualizer" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="visualizerUseRealAudio" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="visualizerCavaSource" type="String">
+      <default></default>
+    </entry>
+    <!-- stereo | mono. Stereo mirrors the two channels with the bass in the
+         middle; mono folds them into one, bass to treble from left to right. -->
+    <entry name="visualizerCavaChannels" type="String">
+      <default>stereo</default>
+    </entry>
+    <entry name="visualizerInCompact" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="visualizerPositionCompact" type="String">
+      <default>bottom</default>
+    </entry>
+    <entry name="visualizerInExpanded" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="visualizerHeight" type="Int">
+      <default>30</default>
+      <min>10</min>
+      <max>100</max>
+    </entry>
+    <entry name="visualizerBars" type="Int">
+      <default>20</default>
+      <min>5</min>
+      <max>50</max>
+    </entry>
+    <entry name="visualizerColor" type="String">
+      <default></default>
+    </entry>
+    <!-- theme | art | custom; empty migrates from visualizerColor as above. -->
+    <entry name="visualizerColorSource" type="String">
+      <default></default>
+    </entry>
+    <entry name="visualizerBehindOpacity" type="Double">
+      <default>0.3</default>
+      <min>0.1</min>
+      <max>1.0</max>
+    </entry>
+    <!-- Height of the compact view's bars below or behind the text, in pixels;
+         0 for automatic. -->
+    <entry name="visualizerCompactHeight" type="Int">
+      <default>0</default>
+      <min>0</min>
+      <max>200</max>
+    </entry>
+    <!-- Opacity of the compact view's bars in every position but behind the
+         text, which keeps visualizerBehindOpacity. -->
+    <entry name="visualizerCompactOpacity" type="Double">
+      <default>1.0</default>
+      <min>0.1</min>
+      <max>1.0</max>
+    </entry>
+  </group>
+</kcfg>

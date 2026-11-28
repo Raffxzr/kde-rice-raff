@@ -1,0 +1,12 @@
+[Libinput][12538][5889][INSTANT USB GAMING MOUSE ]
+PointerAcceleration=-0.600
+PointerAccelerationProfile=1
+
+[Libinput][2][7][SynPS/2 Synaptics TouchPad]
+NaturalScroll=true
+
+[Libinput][49396][501][Usb KeyBoard Usb KeyBoard Consumer Control]
+ScrollFactor=0.75
+
+[Mouse]
+cursorSize=20

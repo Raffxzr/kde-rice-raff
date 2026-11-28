@@ -1,0 +1,13 @@
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+*.bak
+
+# Backup archives / local caches
+*.tar.gz
+*.knsv
+.cache/
+__pycache__/
