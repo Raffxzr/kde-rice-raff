@@ -83,5 +83,5 @@ Script otomatis mem-backup file konfigurasi lama yang tertimpa ke `~/.config-bac
 2. **Log out lalu log in ulang** (atau reboot) agar cursor `Bibata-Modern-Ice`, Window Decoration `MacSequoia-Dark`, GTK sync, dan shell baru aktif penuh.
 
 ### Catatan untuk Hardware Berbeda
-- `config.jsonc` (`fastfetch`) memiliki entri disk `/mnt/sdb2` dan `/mnt/sdb3` serta baris custom GPU `Intel HD Graphics 4600 [Integrated]`; sesuaikan jika dipakai di perangkat lain.
+- `config.jsonc` (`fastfetch`) sudah otomatis mendeteksi GPU (termasuk discrete & integrated) serta seluruh partisi disk yang ter-mount.
 - `config/kcminputrc` menyimpan pengaturan sensitivitas mouse/touchpad untuk perangkat asal (aman dibiarkan, atau ubah ulang lewat System Settings).
