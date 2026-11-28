@@ -2,6 +2,8 @@
 
 Backup setup KDE Plasma 6 (CachyOS Wayland) beserta dotfiles terminal dan shell (`kitty`, `fastfetch`, `zsh`, `powerlevel10k`).
 
+![Desktop Preview](Screenshot.png)
+
 ## Isi Tema & Komponen
 
 ### KDE Plasma Global Theme (`Raff`)
